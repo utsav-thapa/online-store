@@ -3,15 +3,28 @@ package com.pluralsight;
 //TIP To <b>Run</b> code, press <shortcut actionId="Run"/> or
 // click the <icon src="AllIcons.Actions.Execute"/> icon in the gutter.
 public class Main {
-    public static void main(String[] args) {
-        //TIP Press <shortcut actionId="ShowIntentionActions"/> with your caret at the highlighted text
-        // to see how IntelliJ IDEA suggests fixing it.
-        System.out.printf("Hello and welcome!");
+    public static String PRODUCTS_FILE_NAME = "src/main/resources/Products.csv";
+    public static String mainMenu = """
+                    Welcome to Thapa's Store!
+            ----------------------------------
+                        Main Menu
+                    1. Display Products
+                    2. Display Cart
+                    3. Exit -closes out the application (X)
+            
+                    Select one of the options above:""";
 
-        for (int i = 1; i <= 5; i++) {
-            //TIP Press <shortcut actionId="Debug"/> to start debugging your code. We have set one <icon src="AllIcons.Debugger.Db_set_breakpoint"/> breakpoint
-            // for you, but you can always add more by pressing <shortcut actionId="ToggleLineBreakpoint"/>.
-            System.out.println("i = " + i);
+    public static void main(String[] args) {
+
+    }
+
+    public static void setMainMenu(String mainMenu) {
+        Main.mainMenu = mainMenu;
+    }
+
+    public static displayProducts() {
+        for (Product p :  ) {
+            p.displayAllProducts();
         }
     }
 }
